@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Axmadjon Non Markazi</title>
+<style>
+  :root{
+    --clay: #A6532A;
+    --clay-dark: #6E3418;
+    --wheat: #D9A441;
+    --flour: #F6EFE3;
+    --charcoal: #2B211A;
+    --cream-line: #E8DCC4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--flour);
+    color:var(--charcoal);
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height:1.5;
+  }
+  .display{
+    font-family: 'Georgia', serif;
+    font-weight:700;
+  }
+  .sans{
+    font-family: -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  }
+
+  /* Stamp motif - concentric naqsh pattern used as signature */
+  .stamp{
+    width:64px;height:64px;border-radius:50%;
+    background:
+      radial-gradient(circle at center, transparent 0 8px, var(--wheat) 8px 10px, transparent 10px 16px, var(--wheat) 16px 18px, transparent 18px 24px, var(--clay) 24px 27px, transparent 27px),
+      var(--flour);
+    flex-shrink:0;
+  }
+
+  header{
+    display:flex;align-items:center;gap:14px;
+    padding:22px 24px;
+    border-bottom:1px solid var(--cream-line);
+  }
+  header .stamp{width:40px;height:40px;}
+  header .name{font-size:1.15rem;letter-spacing:0.3px;}
+  header .name span{display:block;font-size:0.72rem;color:var(--clay);font-family:sans-serif;letter-spacing:1.5px;text-transform:uppercase;margin-top:2px;}
+
+  .hero{
+    padding:64px 24px 48px;
+    text-align:center;
+    background:linear-gradient(180deg, var(--flour) 0%, #F1E6D0 100%);
+  }
+  .hero .stamp{margin:0 auto 22px;width:80px;height:80px;}
+  .hero h1{
+    font-size:2.4rem;
+    line-height:1.15;
+    color:var(--clay-dark);
+    max-width:520px;margin:0 auto 16px;
+  }
+  .hero p{
+    font-family:sans-serif;
+    color:#5A4A3A;
+    font-size:1rem;
+    max-width:400px;
+    margin:0 auto 28px;
+  }
+  .cta{
+    display:inline-block;
+    background:var(--clay);
+    color:var(--flour);
+    font-family:sans-serif;
+    font-weight:600;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-size:0.95rem;
+    letter-spacing:0.3px;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .cta:hover{background:var(--clay-dark);transform:translateY(-2px);}
+  .cta.secondary{
+    background:transparent;
+    color:var(--clay-dark);
+    border:1.5px solid var(--clay-dark);
+    margin-left:10px;
+  }
+  .cta.secondary:hover{background:var(--clay-dark);color:var(--flour);}
+
+  section{padding:48px 24px;max-width:640px;margin:0 auto;}
+  .eyebrow{
+    font-family:sans-serif;
+    font-size:0.72rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--clay);
+    margin-bottom:8px;
+    text-align:center;
+  }
+  h2{
+    font-size:1.5rem;
+    text-align:center;
+    color:var(--clay-dark);
+    margin-bottom:32px;
+  }
+
+  .products{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+  }
+  .product{
+    background:#fff;
+    border:1px solid var(--cream-line);
+    border-radius:16px;
+    padding:20px 16px;
+    text-align:center;
+  }
+  .product .stamp{width:36px;height:36px;margin:0 auto 10px;}
+  .product h3{font-size:1rem;margin-bottom:4px;}
+  .product p{font-family:sans-serif;font-size:0.82rem;color:#8A7860;}
+
+  .about{
+    background:var(--clay-dark);
+    color:var(--flour);
+    border-radius:20px;
+    text-align:center;
+  }
+  .about .eyebrow{color:var(--wheat);}
+  .about h2{color:var(--flour);}
+  .about p{font-family:sans-serif;font-size:0.95rem;color:#EBD9BE;max-width:460px;margin:0 auto;}
+
+  .info{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .info-row{
+    display:flex;align-items:center;gap:14px;
+    background:#fff;
+    border:1px solid var(--cream-line);
+    border-radius:14px;
+    padding:16px 18px;
+    font-family:sans-serif;
+  }
+  .info-row .icon{
+    width:20px;height:20px;flex-shrink:0;
+    background:var(--wheat);
+    border-radius:50%;
+  }
+  .info-row div{font-size:0.9rem;}
+  .info-row a{color:var(--clay-dark);text-decoration:none;font-weight:600;}
+
+  footer{
+    text-align:center;
+    padding:32px 24px 40px;
+    font-family:sans-serif;
+    font-size:0.78rem;
+    color:#9A8974;
+  }
+
+  @media(min-width:640px){
+    .hero h1{font-size:3rem;}
+    .products{grid-template-columns:repeat(2,1fr);}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="stamp"></div>
+  <div class="name">Axmadjon Non Markazi<span>Har kuni yangi, tandirdan issiq</span></div>
+</header>
+
+<div class="hero">
+  <div class="stamp"></div>
+  <h1 class="display">Tandirdan yangi uzilgan non — har kuni sizga yaqin</h1>
+  <p class="sans">Ertalab pishirilgan, kechgacha issiqligini yo'qotmagan non. Do'konimizga keling yoki qo'ng'iroq qiling.</p>
+  <a href="tel:+998901234567" class="cta">Qo'ng'iroq qilish</a>
+  <a href="#manzil" class="cta secondary">Manzilni ko'rish</a>
+</div>
+
+<section>
+  <div class="eyebrow">Mahsulotlar</div>
+  <h2 class="display">Bugungi tandir</h2>
+  <div class="products">
+    <div class="product">
+      <div class="stamp"></div>
+      <h3>Oddiy non</h3>
+      <p>Klassik patir non</p>
+    </div>
+    <div class="product">
+      <div class="stamp"></div>
+      <h3>Katta non</h3>
+      <p>To'y va marosimlar uchun</p>
+    </div>
+    <div class="product">
+      <div class="stamp"></div>
+      <h3>Qatlama</h3>
+      <p>Yog'li, qatlamli non</p>
+    </div>
+    <div class="product">
+      <div class="stamp"></div>
+      <h3>Somsa</h3>
+      <p>Go'shtli va kartoshkali</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="eyebrow">Biz haqimizda</div>
+  <h2 class="display">10 yildan beri shu mahallada</h2>
+  <p class="sans">Axmadjon Non Markazi — mahalladagi eng ishonchli non do'koni. Har kuni ertalab xamir qorilib, tandirda pishiriladi. Konservant yo'q, faqat un, suv va mehnat.</p>
+</section>
+
+<section id="manzil">
+  <div class="eyebrow">Aloqa</div>
+  <h2 class="display">Bizni toping</h2>
+  <div class="info">
+    <div class="info-row">
+      <div class="icon"></div>
+      <div>Manzil: [Ko'cha nomi], [Tuman], Samarqand</div>
+    </div>
+    <div class="info-row">
+      <div class="icon"></div>
+      <div>Ish vaqti: har kuni 06:00 – 21:00</div>
+    </div>
+    <div class="info-row">
+      <div class="icon"></div>
+      <div>Telefon: <a href="tel:+998901234567">+998 90 123 45 67</a></div>
+    </div>
+    <div class="info-row">
+      <div class="icon"></div>
+      <div>Instagram: <a href="https://www.instagram.com/axmadjon_non_markazi/" target="_blank">@axmadjon_non_markazi</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Axmadjon Non Markazi. Barcha huquqlar himoyalangan.
+</footer>
+
+</body>
+</html>
